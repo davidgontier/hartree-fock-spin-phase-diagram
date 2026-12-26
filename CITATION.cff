@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article below."
+title: "Spin symmetry breaking in the Hartree-Fock electron gas"
+type: software
+authors:
+  - family-names: Gontier
+    given-names: David
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/davidgontier/hartree-fock-spin-phase-diagram"
+preferred-citation:
+  type: article
+  title: "Spin symmetry breaking in the translation-invariant Hartree-Fock electron gas"
+  authors:
+    - family-names: Gontier
+      given-names: David
+    - family-names: Lewin
+      given-names: Mathieu
+  journal: "SIAM Journal on Mathematical Analysis"
+  volume: 51
+  issue: 4
+  start: 3388
+  end: 3423
+  year: 2019
+  doi: 10.1137/19M1243142
